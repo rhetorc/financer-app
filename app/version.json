@@ -1,0 +1,18 @@
+{
+  "code": 1,
+  "name": "1.0",
+  "url": "https://raw.githubusercontent.com/rhetorc/financer-app/main/app/financer-1.apk",
+  "sha256": "0ddbe118e50919022e49bcd12a01b002c26d5dece9f9afc6d7a63f73a9d18ddf",
+  "log": [
+    {
+      "code": 1,
+      "name": "1.0",
+      "date": "2026-12-28",
+      "news": [
+        "First Android app",
+        "Google Drive backup and restore",
+        "Version number and update check"
+      ]
+    }
+  ]
+}
